@@ -1,6 +1,7 @@
 Getting started:
 
 0. Read Bookdown book by Jenny Brian: http://happygitwithr.com/
+and the RStudio help: https://support.rstudio.com/hc/en-us/articles/200532077?version=1.0.44&mode=desktop
 1. Set up Github account: www.github.com
 2. Download Github Desktop: https://desktop.github.com/
 3. Clone this repo to desktop
